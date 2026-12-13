@@ -81,79 +81,43 @@ My edge is connecting Data Science with ML engineering: accurate models that are
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/DataScienceWorld1805/Multiple_Agent_AI">Multi-Agent Research Assistant</a></h3>
-      <p>
-        <strong>Problem:</strong> Researching a topic across many sources is slow, and tracing where each claim comes from is hard.<br/><br/>
-        <strong>What I built:</strong> Orchestrator–worker multi-agent system with LangGraph that researches the web and arXiv in parallel, with retries and multi-LLM support.<br/><br/>
-        <strong>Result:</strong> Cited reports via CLI, API, and web UI, with Markdown/PDF export plus unit and end-to-end tests.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"/>
-        <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&amp;logo=langchain&amp;logoColor=white" alt="LangGraph"/>
-        <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&amp;logo=langchain&amp;logoColor=white" alt="LangChain"/>
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI"/>
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker"/>
-      </p>
-      <p>
-        <a href="https://github.com/DataScienceWorld1805/Multiple_Agent_AI"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repository"/></a>
-        <img src="https://img.shields.io/github/stars/DataScienceWorld1805/Multiple_Agent_AI?style=for-the-badge&amp;labelColor=0f172a&amp;color=eac54f" alt="Stars"/>
-      </p>
+    <td width="50%">
+      <a href="https://github.com/DataScienceWorld1805/Multiple_Agent_AI">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-research-dark.svg"/>
+          <source media="(prefers-color-scheme: light)" srcset="assets/card-research-light.svg"/>
+          <img src="assets/card-research-dark.svg" width="100%" alt="Multi-Agent Research Assistant: LangGraph orchestrator-worker, web and arXiv, CLI, API and web UI."/>
+        </picture>
+      </a>
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/DataScienceWorld1805/Agente_IA_Criminalistica_Forence">Forensic Criminology RAG</a></h3>
-      <p>
-        <strong>Problem:</strong> Finding reliable answers in large forensic documentation is difficult.<br/><br/>
-        <strong>What I built:</strong> RAG pipeline with PDF ingestion, semantic chunking, BGE-M3 embeddings, MMR retrieval, optional reranking, and LangGraph orchestration.<br/><br/>
-        <strong>Result:</strong> Assistant that answers with source citations, available via web UI and CLI.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"/>
-        <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&amp;logo=langchain&amp;logoColor=white" alt="LangGraph"/>
-        <img src="https://img.shields.io/badge/ChromaDB-FF6F61?style=flat-square" alt="ChromaDB"/>
-        <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square&amp;logo=groq&amp;logoColor=white" alt="Groq"/>
-        <img src="https://img.shields.io/badge/Gradio-FF7C00?style=flat-square&amp;logo=gradio&amp;logoColor=white" alt="Gradio"/>
-      </p>
-      <p>
-        <a href="https://github.com/DataScienceWorld1805/Agente_IA_Criminalistica_Forence"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repository"/></a>
-        <img src="https://img.shields.io/github/stars/DataScienceWorld1805/Agente_IA_Criminalistica_Forence?style=for-the-badge&amp;labelColor=0f172a&amp;color=eac54f" alt="Stars"/>
-      </p>
+    <td width="50%">
+      <a href="https://github.com/DataScienceWorld1805/Agente_IA_Criminalistica_Forence">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-forensic-dark.svg"/>
+          <source media="(prefers-color-scheme: light)" srcset="assets/card-forensic-light.svg"/>
+          <img src="assets/card-forensic-dark.svg" width="100%" alt="Forensic Criminology RAG: PDF ingestion, BGE-M3, MMR, cited answers."/>
+        </picture>
+      </a>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/DataScienceWorld1805/EDA-ML-MODELO-1">Credit Risk Prediction</a></h3>
-      <p>
-        <strong>Problem:</strong> Estimate the risk of loan default.<br/><br/>
-        <strong>What I built:</strong> EDA on 32,581 records and comparison of Logistic Regression, Random Forest, and Gradient Boosting with stratified splits.<br/><br/>
-        <strong>Result:</strong> Random Forest with <strong>0.93 accuracy</strong> and <strong>0.93 ROC-AUC</strong> on the test set.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"/>
-        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="Pandas"/>
-        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white" alt="scikit-learn"/>
-      </p>
-      <p>
-        <a href="https://github.com/DataScienceWorld1805/EDA-ML-MODELO-1"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repository"/></a>
-        <img src="https://img.shields.io/github/stars/DataScienceWorld1805/EDA-ML-MODELO-1?style=for-the-badge&amp;labelColor=0f172a&amp;color=eac54f" alt="Stars"/>
-      </p>
+    <td width="50%">
+      <a href="https://github.com/DataScienceWorld1805/EDA-ML-MODELO-1">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-credit-dark.svg"/>
+          <source media="(prefers-color-scheme: light)" srcset="assets/card-credit-light.svg"/>
+          <img src="assets/card-credit-dark.svg" width="100%" alt="Credit Risk Prediction: 32,581 records, Random Forest accuracy 0.93 and ROC-AUC 0.93."/>
+        </picture>
+      </a>
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/DataScienceWorld1805/Customer-Personality-Analysis-Clustering">Customer Segmentation</a></h3>
-      <p>
-        <strong>Problem:</strong> Group customers by profile and purchases to guide campaigns.<br/><br/>
-        <strong>What I built:</strong> Cleaning, outlier handling, feature engineering, and comparison of K-Means, hierarchical clustering, and GMM.<br/><br/>
-        <strong>Result:</strong> 5 profiled segments on 2,240 customers (exploratory analysis).
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"/>
-        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="Pandas"/>
-        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white" alt="scikit-learn"/>
-      </p>
-      <p>
-        <a href="https://github.com/DataScienceWorld1805/Customer-Personality-Analysis-Clustering"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repository"/></a>
-        <img src="https://img.shields.io/github/stars/DataScienceWorld1805/Customer-Personality-Analysis-Clustering?style=for-the-badge&amp;labelColor=0f172a&amp;color=eac54f" alt="Stars"/>
-      </p>
+    <td width="50%">
+      <a href="https://github.com/DataScienceWorld1805/Customer-Personality-Analysis-Clustering">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-customers-dark.svg"/>
+          <source media="(prefers-color-scheme: light)" srcset="assets/card-customers-light.svg"/>
+          <img src="assets/card-customers-dark.svg" width="100%" alt="Customer Segmentation: 5 segments on 2,240 customers."/>
+        </picture>
+      </a>
     </td>
   </tr>
 </table>
