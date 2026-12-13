@@ -224,6 +224,14 @@ My edge is connecting Data Science with ML engineering: accurate models that are
   </picture>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/pulse-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="assets/pulse-light.svg"/>
+    <img src="assets/pulse-dark.svg" width="100%" alt="Contribution pulse last 12 months: 244 contributions, streak 1d / best 3d"/>
+  </picture>
+</p>
+
 <details>
 <summary><b>More live cards</b> <sub>(third-party; may be slow)</sub></summary>
 <br/>
