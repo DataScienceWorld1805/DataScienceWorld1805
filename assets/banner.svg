@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="AI Engineer abstract network banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#94a3b8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.15"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="0.6"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="280" fill="url(#bg)"/>
+  <rect width="1200" height="280" fill="url(#accent)"/>
+
+  <!-- subtle grid -->
+  <g stroke="#334155" stroke-width="1" opacity="0.45">
+    <path d="M0 70 H1200 M0 140 H1200 M0 210 H1200"/>
+    <path d="M150 0 V280 M300 0 V280 M450 0 V280 M600 0 V280 M750 0 V280 M900 0 V280 M1050 0 V280"/>
+  </g>
+
+  <!-- network edges -->
+  <g stroke="#64748b" stroke-width="1.4" opacity="0.75" fill="none">
+    <path d="M180 190 L320 110 L470 160 L620 85 L780 145 L940 95 L1080 170"/>
+    <path d="M220 90 L320 110 L410 210 L620 85 L700 220 L940 95 L1020 220"/>
+    <path d="M470 160 L560 220 L700 220 L780 145"/>
+    <path d="M320 110 L560 220"/>
+  </g>
+
+  <!-- nodes -->
+  <g filter="url(#soft)">
+    <circle cx="180" cy="190" r="6" fill="#94a3b8"/>
+    <circle cx="220" cy="90" r="5" fill="#64748b"/>
+    <circle cx="320" cy="110" r="8" fill="#38bdf8"/>
+    <circle cx="410" cy="210" r="5" fill="#94a3b8"/>
+    <circle cx="470" cy="160" r="7" fill="#e2e8f0"/>
+    <circle cx="560" cy="220" r="5" fill="#64748b"/>
+    <circle cx="620" cy="85" r="9" fill="#38bdf8"/>
+    <circle cx="700" cy="220" r="6" fill="#94a3b8"/>
+    <circle cx="780" cy="145" r="7" fill="#e2e8f0"/>
+    <circle cx="940" cy="95" r="8" fill="#38bdf8"/>
+    <circle cx="1020" cy="220" r="5" fill="#64748b"/>
+    <circle cx="1080" cy="170" r="6" fill="#94a3b8"/>
+  </g>
+
+  <!-- bottom accent line -->
+  <rect x="0" y="276" width="1200" height="4" fill="#38bdf8" opacity="0.55"/>
+</svg>
