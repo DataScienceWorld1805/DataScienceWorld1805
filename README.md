@@ -8,10 +8,6 @@
 </picture>
 
 <p align="center">
-  <img src="assets/avatar-forge.jpg" width="180" height="180" alt="Martin Alonso — AI Engineer. Corporate 3D neural model in glass."/>
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/martin-oscar-alonso-75801b78/"><img src="assets/badge-linkedin.svg" height="38" alt="LinkedIn"/></a>
   <a href="mailto:datascienceworld1805@gmail.com"><img src="assets/badge-email.svg" height="38" alt="Email"/></a>
   <a href="https://github.com/DataScienceWorld1805"><img src="assets/badge-github.svg" height="38" alt="GitHub"/></a>
