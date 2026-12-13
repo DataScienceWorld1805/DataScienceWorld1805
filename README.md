@@ -22,14 +22,16 @@
   <a href="#overview"><img src="https://img.shields.io/badge/01-overview-38bdf8?style=flat-square&amp;labelColor=0f172a" alt="01 overview"/></a>
   <a href="#projects"><img src="https://img.shields.io/badge/02-projects-10b981?style=flat-square&amp;labelColor=0f172a" alt="02 projects"/></a>
   <a href="#stack"><img src="https://img.shields.io/badge/03-stack-38bdf8?style=flat-square&amp;labelColor=0f172a" alt="03 stack"/></a>
-  <a href="#forging"><img src="https://img.shields.io/badge/04-forging-f59e0b?style=flat-square&amp;labelColor=0f172a" alt="04 forging"/></a>
-  <a href="#connect"><img src="https://img.shields.io/badge/05-connect-10b981?style=flat-square&amp;labelColor=0f172a" alt="05 connect"/></a>
+  <a href="#telemetry"><img src="https://img.shields.io/badge/04-telemetry-a78bfa?style=flat-square&amp;labelColor=0f172a" alt="04 telemetry"/></a>
+  <a href="#forging"><img src="https://img.shields.io/badge/05-forging-f59e0b?style=flat-square&amp;labelColor=0f172a" alt="05 forging"/></a>
+  <a href="#connect"><img src="https://img.shields.io/badge/06-connect-10b981?style=flat-square&amp;labelColor=0f172a" alt="06 connect"/></a>
 </p>
 
 <p align="center">
   <b>Start here:</b>
   &nbsp;<a href="#projects">Projects</a>
   &nbsp;·&nbsp;<a href="#stack">Stack</a>
+  &nbsp;·&nbsp;<a href="#telemetry">Telemetry</a>
   &nbsp;·&nbsp;<a href="#connect">Contact</a>
 </p>
 
@@ -202,11 +204,54 @@ My edge is connecting Data Science with ML engineering: accurate models that are
   <img src="assets/divider-dark.svg" width="100%" alt=""/>
 </picture>
 
+<a id="telemetry"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-telemetry-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/h-telemetry-light.svg"/>
+  <img src="assets/h-telemetry-dark.svg" width="100%" alt="04 Telemetry"/>
+</picture>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg"/>
+    <img src="assets/stats-dark.svg" width="49%" alt="System telemetry: commits, stars, repos, pull requests, followers, joined year"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/langs-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="assets/langs-light.svg"/>
+    <img src="assets/langs-dark.svg" width="49%" alt="Language mix across public repositories"/>
+  </picture>
+</p>
+
+<details>
+<summary><b>More live cards</b> <sub>(third-party; may be slow)</sub></summary>
+<br/>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=DataScienceWorld1805&amp;show_icons=true&amp;hide_border=true&amp;rank_icon=github&amp;border_radius=12&amp;bg_color=0f172a&amp;title_color=38bdf8&amp;icon_color=10b981&amp;text_color=e2e8f0&amp;ring_color=38bdf8"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=DataScienceWorld1805&amp;show_icons=true&amp;hide_border=true&amp;rank_icon=github&amp;border_radius=12&amp;bg_color=f8fafc&amp;title_color=0284c7&amp;icon_color=047857&amp;text_color=0f172a&amp;ring_color=0284c7"/>
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=DataScienceWorld1805&amp;show_icons=true&amp;hide_border=true&amp;rank_icon=github&amp;border_radius=12&amp;bg_color=0f172a&amp;title_color=38bdf8&amp;icon_color=10b981&amp;text_color=e2e8f0&amp;ring_color=38bdf8" alt="GitHub stats"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=DataScienceWorld1805&amp;hide_border=true&amp;border_radius=12&amp;background=0F172A&amp;ring=38BDF8&amp;fire=10B981&amp;currStreakLabel=38BDF8&amp;sideLabels=E2E8F0&amp;currStreakNum=E2E8F0&amp;sideNums=E2E8F0&amp;dates=64748B&amp;stroke=1E293B"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=DataScienceWorld1805&amp;hide_border=true&amp;border_radius=12&amp;background=F8FAFC&amp;ring=0284C7&amp;fire=047857&amp;currStreakLabel=0284C7&amp;sideLabels=0F172A&amp;currStreakNum=0F172A&amp;sideNums=0F172A&amp;dates=64748B&amp;stroke=CBD5E1"/>
+    <img height="165" src="https://streak-stats.demolab.com?user=DataScienceWorld1805&amp;hide_border=true&amp;border_radius=12&amp;background=0F172A&amp;ring=38BDF8&amp;fire=10B981&amp;currStreakLabel=38BDF8&amp;sideLabels=E2E8F0&amp;currStreakNum=E2E8F0&amp;sideNums=E2E8F0&amp;dates=64748B&amp;stroke=1E293B" alt="GitHub streak"/>
+  </picture>
+</p>
+</details>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg"/>
+  <img src="assets/divider-dark.svg" width="100%" alt=""/>
+</picture>
+
 <a id="forging"></a>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/h-forging-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="assets/h-forging-light.svg"/>
-  <img src="assets/h-forging-dark.svg" width="100%" alt="04 Currently Forging"/>
+  <img src="assets/h-forging-dark.svg" width="100%" alt="05 Currently Forging"/>
 </picture>
 
 Researching and learning **Rust** and its AI ecosystem:
@@ -233,7 +278,7 @@ Goal: ship AI systems in production with better performance and lower resource u
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/h-connect-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="assets/h-connect-light.svg"/>
-  <img src="assets/h-connect-dark.svg" width="100%" alt="05 Connect"/>
+  <img src="assets/h-connect-dark.svg" width="100%" alt="06 Connect"/>
 </picture>
 
 <p align="center">Building production ML, GenAI agents, or RAG systems — or hiring for an AI / ML Engineer role? Let's talk.</p>

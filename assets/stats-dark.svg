@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="290" viewBox="0 0 580 290" role="img" aria-label="System telemetry for DataScienceWorld1805">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#020617"/><stop offset="1" stop-color="#0f172a"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="578" height="288" rx="18" fill="url(#bg)" stroke="#38bdf8" stroke-opacity=".55"/>
+  <path d="M14 28 V14 H28" fill="none" stroke="#38bdf8" stroke-width="1.6"/>
+  <path d="M552 14 H566 V28" fill="none" stroke="#38bdf8" stroke-width="1.6"/>
+  <path d="M14 262 V276 H28" fill="none" stroke="#38bdf8" stroke-width="1.6"/>
+  <path d="M552 276 H566 V262" fill="none" stroke="#38bdf8" stroke-width="1.6"/>
+  <circle cx="24" cy="30" r="4" fill="#10b981"/>
+  <text x="36" y="34" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" font-weight="800" letter-spacing="1.5" fill="#f8fafc">SYSTEM TELEMETRY</text>
+  <text x="556" y="34" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11" fill="#38bdf8">@DataScienceWorld1805  ·  2026-12-13</text>
+  
+  <g transform="translate(24 58)">
+    <rect width="168" height="96" rx="14" fill="#0b1328" stroke="#38bdf8" stroke-opacity=".55"/>
+    <text x="16" y="28" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#64748b">COMMITS</text>
+    <text x="16" y="72" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="34" font-weight="800" fill="#38bdf8">166</text>
+    <rect x="128" y="68" width="22" height="14" rx="2" fill="#38bdf8" fill-opacity=".18"/>
+    <rect x="132" y="74" width="4" height="5" fill="#38bdf8" opacity=".8"/>
+    <rect x="138" y="71" width="4" height="8" fill="#38bdf8" opacity=".9"/>
+    <rect x="144" y="68" width="4" height="11" fill="#38bdf8"/>
+  </g>
+  <g transform="translate(208 58)">
+    <rect width="168" height="96" rx="14" fill="#0b1328" stroke="#10b981" stroke-opacity=".55"/>
+    <text x="16" y="28" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#64748b">STARS EARNED</text>
+    <text x="16" y="72" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="34" font-weight="800" fill="#10b981">1</text>
+    <rect x="128" y="68" width="22" height="14" rx="2" fill="#10b981" fill-opacity=".18"/>
+    <rect x="132" y="74" width="4" height="5" fill="#10b981" opacity=".8"/>
+    <rect x="138" y="71" width="4" height="8" fill="#10b981" opacity=".9"/>
+    <rect x="144" y="68" width="4" height="11" fill="#10b981"/>
+  </g>
+  <g transform="translate(392 58)">
+    <rect width="168" height="96" rx="14" fill="#0b1328" stroke="#f59e0b" stroke-opacity=".55"/>
+    <text x="16" y="28" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#64748b">PUBLIC REPOS</text>
+    <text x="16" y="72" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="34" font-weight="800" fill="#f59e0b">17</text>
+    <rect x="128" y="68" width="22" height="14" rx="2" fill="#f59e0b" fill-opacity=".18"/>
+    <rect x="132" y="74" width="4" height="5" fill="#f59e0b" opacity=".8"/>
+    <rect x="138" y="71" width="4" height="8" fill="#f59e0b" opacity=".9"/>
+    <rect x="144" y="68" width="4" height="11" fill="#f59e0b"/>
+  </g>
+  <g transform="translate(24 168)">
+    <rect width="168" height="96" rx="14" fill="#0b1328" stroke="#a78bfa" stroke-opacity=".55"/>
+    <text x="16" y="28" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#64748b">PULL REQUESTS</text>
+    <text x="16" y="72" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="34" font-weight="800" fill="#a78bfa">0</text>
+    <rect x="128" y="68" width="22" height="14" rx="2" fill="#a78bfa" fill-opacity=".18"/>
+    <rect x="132" y="74" width="4" height="5" fill="#a78bfa" opacity=".8"/>
+    <rect x="138" y="71" width="4" height="8" fill="#a78bfa" opacity=".9"/>
+    <rect x="144" y="68" width="4" height="11" fill="#a78bfa"/>
+  </g>
+  <g transform="translate(208 168)">
+    <rect width="168" height="96" rx="14" fill="#0b1328" stroke="#22d3ee" stroke-opacity=".55"/>
+    <text x="16" y="28" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#64748b">FOLLOWERS</text>
+    <text x="16" y="72" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="34" font-weight="800" fill="#22d3ee">0</text>
+    <rect x="128" y="68" width="22" height="14" rx="2" fill="#22d3ee" fill-opacity=".18"/>
+    <rect x="132" y="74" width="4" height="5" fill="#22d3ee" opacity=".8"/>
+    <rect x="138" y="71" width="4" height="8" fill="#22d3ee" opacity=".9"/>
+    <rect x="144" y="68" width="4" height="11" fill="#22d3ee"/>
+  </g>
+  <g transform="translate(392 168)">
+    <rect width="168" height="96" rx="14" fill="#0b1328" stroke="#f472b6" stroke-opacity=".55"/>
+    <text x="16" y="28" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#64748b">JOINED</text>
+    <text x="16" y="72" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="34" font-weight="800" fill="#f472b6">2025</text>
+    <rect x="128" y="68" width="22" height="14" rx="2" fill="#f472b6" fill-opacity=".18"/>
+    <rect x="132" y="74" width="4" height="5" fill="#f472b6" opacity=".8"/>
+    <rect x="138" y="71" width="4" height="8" fill="#f472b6" opacity=".9"/>
+    <rect x="144" y="68" width="4" height="11" fill="#f472b6"/>
+  </g>
+</svg>
