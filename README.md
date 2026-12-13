@@ -261,9 +261,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/forging-dark.svg?v=forge3d5"/>
-    <source media="(prefers-color-scheme: light)" srcset="assets/forging-light.svg?v=forge3d5"/>
-    <img src="assets/forging-dark.svg?v=forge3d5" width="100%" alt="Currently forging: Rust 3D stack — Candle · Burn, Rig, ort, linfa. Status researching. Goal: ship AI systems in production."/>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/forging-dark.svg?v=orbit1"/>
+    <source media="(prefers-color-scheme: light)" srcset="assets/forging-light.svg?v=orbit1"/>
+    <img src="assets/forging-dark.svg?v=orbit1" width="100%" alt="Currently forging: Rust for production AI systems. Candle · Burn, Rig, ort, linfa. Status researching. Goal: ship AI systems in production."/>
   </picture>
 </p>
 
