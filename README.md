@@ -137,13 +137,11 @@ My edge is connecting Data Science with ML engineering: accurate models that are
   <img src="assets/h-stack-dark.svg" width="100%" alt="03 Tech Stack"/>
 </picture>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,docker,kubernetes,aws,gcp,git,bash,fastapi&amp;theme=dark&amp;perline=11"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,docker,kubernetes,aws,gcp,git,bash,fastapi&amp;theme=light&amp;perline=11"/>
-    <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,docker,kubernetes,aws,gcp,git,bash,fastapi&amp;theme=dark&amp;perline=11" alt="Core stack icons"/>
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/orbit-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/orbit-light.svg"/>
+  <img src="assets/orbit-dark.svg" width="100%" alt="Tech stack orbit around a FORGE production core. Inner ring GenAI: LangGraph, LangChain, RAG, ChromaDB, Groq, Agents. Middle ring ML/DL: PyTorch, TensorFlow, scikit-learn, XGBoost, OpenAI, Anthropic, Gemini, Pandas. Outer ring MLOps: Python, FastAPI, Docker, Kubernetes, Airflow, GitLab, Jenkins, AWS, GCP, Git, SQL."/>
+</picture>
 
 <details>
 <summary><b>Full toolbox</b> <sub>(click to expand)</sub></summary>
