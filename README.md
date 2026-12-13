@@ -64,19 +64,34 @@
   </thead>
   <tbody>
     <tr>
-      <td align="center">🔭</td>
-      <td><b>End-to-end ownership</b></td>
-      <td align="justify">From large-scale ingestion and ETL to models in production.</td>
+      <td align="center">🧠</td>
+      <td><b>Production ML</b></td>
+      <td align="justify">As AI / Machine Learning Engineer Ssr. at Tsoft (Movistar–Telefónica), I developed and shipped AI and ML models to production to improve customer operations — not notebooks, systems that run.</td>
+    </tr>
+    <tr>
+      <td align="center">🤖</td>
+      <td><b>LLMs, RAG &amp; agents</b></td>
+      <td align="justify">I design retrieval-grounded and multi-agent systems: forensic RAG with cited answers, LangGraph orchestrator-worker research agents, and agents that turn business questions into auditable analysis. UTN FRBA Generative AI diploma (outstanding).</td>
+    </tr>
+    <tr>
+      <td align="center">📉</td>
+      <td><b>Applied ML</b></td>
+      <td align="justify">Supervised and unsupervised models tied to business risk: credit-risk Random Forest (0.93 accuracy and ROC-AUC on test), e-commerce fraud LightGBM (ROC-AUC 0.95, F1 0.88), and customer segmentation for targeting.</td>
     </tr>
     <tr>
       <td align="center">⚙️</td>
       <td><b>MLOps</b></td>
-      <td align="justify">Pipeline orchestration and automated deployment across the full lifecycle.</td>
+      <td align="justify">Full lifecycle from train to serve: Airflow orchestration, Docker, Kubernetes, GitLab CI/CD, and cloud (AWS / GCP). DevOps and cloud background so models are deployable, monitored, and maintainable.</td>
     </tr>
     <tr>
-      <td align="center">📈</td>
-      <td><b>Impact</b></td>
-      <td align="justify">AI systems optimized for measurable results, not just model metrics.</td>
+      <td align="center">🏦</td>
+      <td><b>AI in production systems</b></td>
+      <td align="justify">At Banco Galicia I work as Software Developer / AI Engineer on core financial SWIFT messaging — modernizing a production platform where reliability, data flow, and engineering discipline matter as much as the model.</td>
+    </tr>
+    <tr>
+      <td align="center">🔭</td>
+      <td><b>End-to-end AI</b></td>
+      <td align="justify">Headline stack in practice: Python, PyTorch, LangGraph, SQL, MLOps, Docker, and cloud. From ingestion and ETL through training to FastAPI serving and agents — <code>INGEST → TRAIN → SERVE → AGENT</code>.</td>
     </tr>
   </tbody>
 </table>
