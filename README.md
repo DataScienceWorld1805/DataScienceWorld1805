@@ -4,10 +4,6 @@
 
   <img src="./assets/banner.jpg" alt="AI Engineer | ML Engineer banner" width="100%" />
 
-  <br/><br/>
-
-  <img src="./assets/profile.jpg" alt="Martin Alonso — AI Engineer" width="180" />
-
   # Martin Alonso
 
   <!-- Typing SVG by DenverCoder1 — https://github.com/DenverCoder1/readme-typing-svg -->
