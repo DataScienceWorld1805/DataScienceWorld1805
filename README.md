@@ -4,11 +4,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg"/>
-  <img src="assets/hero-dark.svg" width="100%" alt="Martin Alonso, AI Engineer. LLMs, RAG and AI Agents. Buenos Aires. In tech since 2017, AI and ML since 2023. AI Engineer at Banco Galicia. Projects and education cube."/>
+  <img src="assets/hero-dark.svg" width="100%" alt="Martin Alonso, AI Engineer | ML Engineer. Building AI systems for production. Pipeline: ingest, train, serve, agent."/>
 </picture>
 
 <p align="center">
-  <img src="assets/avatar-forge.jpg" width="180" height="180" alt="Martin Alonso — AI Engineer. 3D neural core: ingest, train, serve, agent."/>
+  <img src="assets/avatar-forge.jpg" width="180" height="180" alt="Martin Alonso — AI Engineer. Corporate 3D neural model in glass."/>
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 
 <p align="center">
   <b>AI Engineer building production ML and GenAI systems.</b> I turn messy, real-world workflows into models and agents that are scalable, tested and safe to ship.<br/>
-  <sub>Open to AI Engineer / ML Engineer roles · 5+ years in Data Science · <code>INGEST → TRAIN → SERVE → AGENT</code></sub>
+  <sub>Open to AI Engineer / ML Engineer roles · Buenos Aires · <code>INGEST → TRAIN → SERVE → AGENT</code></sub>
 </p>
 
 <p align="center">

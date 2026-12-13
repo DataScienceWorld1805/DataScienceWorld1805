@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="119" height="28" viewBox="0 0 119 28" role="img" aria-label="05 forging">
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="28" viewBox="0 0 120 28" role="img" aria-label="05 forging">
   <rect width="34" height="28" rx="6" fill="#0f172a"/>
   <text x="17" y="18" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11" font-weight="800" fill="#94a3b8">05</text>
-  <rect x="32" width="87" height="28" rx="6" fill="#f59e0b"/>
+  <rect x="32" width="88" height="28" rx="6" fill="#f59e0b"/>
   <rect x="32" width="8" height="28" fill="#f59e0b"/>
-  <text x="76" y="18" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11" font-weight="800" fill="#0f172a">forging</text>
+  <text x="76.0" y="18" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11" font-weight="800" fill="#0f172a">forging</text>
 </svg>
