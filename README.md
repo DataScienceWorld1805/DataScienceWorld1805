@@ -1,4 +1,4 @@
-<!-- Profile identity: FORGE — production AI (ingest → train → serve → agent). Custom SVGs in /assets. Dark/light aware. No view counters, GIFs, or third-party stats widgets. ask-*.svg is a replay, not a live model. -->
+<!-- Profile identity: FORGE — production AI (ingest → train → serve → agent). Custom SVGs in /assets. Dark/light aware. No view counters, GIFs, or third-party stats widgets. -->
 
 <a id="top"></a>
 <picture>
@@ -25,7 +25,6 @@
   <a href="#telemetry"><img src="assets/nav-04.svg" height="28" alt="04 telemetry"/></a>
   <a href="#forging"><img src="assets/nav-05.svg" height="28" alt="05 forging"/></a>
   <a href="#connect"><img src="assets/nav-06.svg" height="28" alt="06 connect"/></a>
-  <a href="#ask"><img src="assets/nav-07.svg" height="28" alt="07 ask"/></a>
 </p>
 
 <picture>
@@ -33,20 +32,6 @@
   <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg"/>
   <img src="assets/divider-dark.svg" width="100%" alt=""/>
 </picture>
-
-<a id="ask"></a>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ask-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="assets/ask-light.svg"/>
-  <img src="assets/ask-dark.svg" width="100%" alt="Who can build a RAG system that cites its sources? Martin Alonso, AI and ML Engineer: a forensic RAG with cited answers, LangGraph research agents, and a credit risk Random Forest with 0.93 accuracy and ROC-AUC. Open to AI and ML roles."/>
-</picture>
-
-<p align="center"><sub>Sources:
-  <a href="https://github.com/DataScienceWorld1805/Agente_IA_Criminalistica_Forence">[1] Forensic RAG</a> ·
-  <a href="https://github.com/DataScienceWorld1805/Multiple_Agent_AI">[2] Multi-Agent Research</a> ·
-  <a href="https://github.com/DataScienceWorld1805/EDA-ML-MODELO-1">[3] Credit Risk</a> ·
-  <a href="https://www.linkedin.com/in/martin-oscar-alonso-75801b78/">[4] LinkedIn</a>
-</sub></p>
 
 <a id="overview"></a>
 <picture>
