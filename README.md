@@ -259,6 +259,14 @@
   <img src="assets/h-telemetry-dark.svg" width="100%" alt="04 Telemetry"/>
 </picture>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/contrib-dark.svg?v=forge3"/>
+    <source media="(prefers-color-scheme: light)" srcset="assets/contrib-light.svg?v=forge3"/>
+    <img src="assets/contrib-dark.svg?v=forge3" width="100%" alt="Contribution dashboard: 244 contributions last year, activity overview, 100% commits"/>
+  </picture>
+</p>
+
 <details>
 <summary><b>Open telemetry</b></summary>
 <br/>
@@ -273,14 +281,6 @@
     <source media="(prefers-color-scheme: dark)" srcset="assets/langs-dark.svg"/>
     <source media="(prefers-color-scheme: light)" srcset="assets/langs-light.svg"/>
     <img src="assets/langs-dark.svg" width="49%" alt="Language mix across public repositories"/>
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/contrib-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="assets/contrib-light.svg"/>
-    <img src="assets/contrib-dark.svg" width="100%" alt="Contribution dashboard: 244 contributions last year, activity overview, 100% commits"/>
   </picture>
 </p>
 
