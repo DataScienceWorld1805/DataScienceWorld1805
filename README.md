@@ -190,7 +190,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/orbit-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="assets/orbit-light.svg"/>
-  <img src="assets/orbit-dark.svg" width="100%" alt="Tech stack orbit around a FORGE production core. Inner ring GenAI: LangGraph, LangChain, RAG, ChromaDB, Groq, Agents. Middle ring ML/DL: PyTorch, TensorFlow, scikit-learn, XGBoost, OpenAI, Anthropic, Gemini, Pandas. Outer ring MLOps: Python, FastAPI, Docker, Kubernetes, Airflow, GitLab, Jenkins, AWS, GCP, Git, SQL."/>
+  <img src="assets/orbit-dark.svg" width="100%" alt="Tech stack orbit around FORGE core. Larger rotating pills: GenAI, ML/DL and MLOps tools."/>
 </picture>
 
 <details>
