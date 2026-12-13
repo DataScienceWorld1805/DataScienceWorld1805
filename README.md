@@ -278,17 +278,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/pulse-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="assets/pulse-light.svg"/>
-    <img src="assets/pulse-dark.svg" width="100%" alt="Contribution pulse last 12 months: 244 contributions, streak 1d / best 3d"/>
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg"/>
-    <img src="assets/activity-dark.svg" width="100%" alt="Activity overview: 100% commits. Contributed to Multiple_Agent_AI and other repositories."/>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/contrib-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="assets/contrib-light.svg"/>
+    <img src="assets/contrib-dark.svg" width="100%" alt="Contribution dashboard: 244 contributions last year, activity overview, 100% commits"/>
   </picture>
 </p>
 
