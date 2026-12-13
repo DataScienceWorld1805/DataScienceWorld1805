@@ -4,8 +4,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg"/>
-  <img src="assets/hero-dark.svg" width="100%" alt="Martin Alonso, AI Engineer | ML Engineer. Building AI systems for production. Pipeline: ingest, train, serve, agent."/>
+  <img src="assets/hero-dark.svg" width="100%" alt="Martin Alonso, AI Engineer. LLMs, RAG and AI Agents. Buenos Aires. In tech since 2017, AI and ML since 2023. AI Engineer at Banco Galicia. Projects and education cube."/>
 </picture>
+
+<p align="center">
+  <img src="assets/avatar-forge.jpg" width="180" height="180" alt="Martin Alonso — AI Engineer. 3D neural core: ingest, train, serve, agent."/>
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/martin-oscar-alonso-75801b78/"><img src="assets/badge-linkedin.svg" height="38" alt="LinkedIn"/></a>
