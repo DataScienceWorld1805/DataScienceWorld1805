@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="137" height="28" viewBox="0 0 137 28" role="img" aria-label="04 telemetry">
+  <rect width="34" height="28" rx="6" fill="#0f172a"/>
+  <text x="17" y="18" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11" font-weight="800" fill="#94a3b8">04</text>
+  <rect x="32" width="105" height="28" rx="6" fill="#a78bfa"/>
+  <rect x="32" width="8" height="28" fill="#a78bfa"/>
+  <text x="84" y="18" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11" font-weight="800" fill="#0f172a">telemetry</text>
+</svg>

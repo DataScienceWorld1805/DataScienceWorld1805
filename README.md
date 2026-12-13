@@ -14,25 +14,17 @@
 </p>
 
 <p align="center">
-  <b>AI Engineer | ML Engineer</b> — I turn data and models into production systems: ML/DL, GenAI agents, and the pipelines that keep them reliable.<br/>
-  <sub>Open to AI Engineer / ML Engineer roles · 5+ years in Data Science</sub>
+  <b>AI Engineer building production ML and GenAI systems.</b> I turn messy, real-world workflows into models and agents that are scalable, tested and safe to ship.<br/>
+  <sub>Open to AI Engineer / ML Engineer roles · 5+ years in Data Science · <code>INGEST → TRAIN → SERVE → AGENT</code></sub>
 </p>
 
 <p align="center">
-  <a href="#overview"><img src="https://img.shields.io/badge/01-overview-38bdf8?style=flat-square&amp;labelColor=0f172a" alt="01 overview"/></a>
-  <a href="#projects"><img src="https://img.shields.io/badge/02-projects-10b981?style=flat-square&amp;labelColor=0f172a" alt="02 projects"/></a>
-  <a href="#stack"><img src="https://img.shields.io/badge/03-stack-38bdf8?style=flat-square&amp;labelColor=0f172a" alt="03 stack"/></a>
-  <a href="#telemetry"><img src="https://img.shields.io/badge/04-telemetry-a78bfa?style=flat-square&amp;labelColor=0f172a" alt="04 telemetry"/></a>
-  <a href="#forging"><img src="https://img.shields.io/badge/05-forging-f59e0b?style=flat-square&amp;labelColor=0f172a" alt="05 forging"/></a>
-  <a href="#connect"><img src="https://img.shields.io/badge/06-connect-10b981?style=flat-square&amp;labelColor=0f172a" alt="06 connect"/></a>
-</p>
-
-<p align="center">
-  <b>Start here:</b>
-  &nbsp;<a href="#projects">Projects</a>
-  &nbsp;·&nbsp;<a href="#stack">Stack</a>
-  &nbsp;·&nbsp;<a href="#telemetry">Telemetry</a>
-  &nbsp;·&nbsp;<a href="#connect">Contact</a>
+  <a href="#overview"><img src="assets/nav-01.svg" height="28" alt="01 overview"/></a>
+  <a href="#projects"><img src="assets/nav-02.svg" height="28" alt="02 projects"/></a>
+  <a href="#stack"><img src="assets/nav-03.svg" height="28" alt="03 stack"/></a>
+  <a href="#telemetry"><img src="assets/nav-04.svg" height="28" alt="04 telemetry"/></a>
+  <a href="#forging"><img src="assets/nav-05.svg" height="28" alt="05 forging"/></a>
+  <a href="#connect"><img src="assets/nav-06.svg" height="28" alt="06 connect"/></a>
 </p>
 
 <picture>
