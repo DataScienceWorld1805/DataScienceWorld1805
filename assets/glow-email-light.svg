@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="56" viewBox="0 0 520 56" role="img" aria-label="datascienceworld1805@gmail.com">
+  <defs>
+    <filter id="g" x="-30%" y="-40%" width="160%" height="180%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <text x="260" y="36" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" font-weight="800" letter-spacing="1.2" fill="#047857" filter="url(#g)">DATASCIENCEWORLD1805@GMAIL.COM</text>
+  <text x="260" y="36" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" font-weight="800" letter-spacing="1.2" fill="#065f46">DATASCIENCEWORLD1805@GMAIL.COM</text>
+</svg>

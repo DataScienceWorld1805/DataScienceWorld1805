@@ -302,12 +302,31 @@ My edge is connecting Data Science with ML engineering: accurate models that are
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/martin-oscar-alonso-75801b78/"><img src="https://img.shields.io/badge/LinkedIn-Martin%20Alonso-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:datascienceworld1805@gmail.com"><img src="https://img.shields.io/badge/datascienceworld1805%40gmail.com-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/martin-oscar-alonso-75801b78/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/glow-linkedin-dark.svg"/>
+      <source media="(prefers-color-scheme: light)" srcset="assets/glow-linkedin-light.svg"/>
+      <img src="assets/glow-linkedin-dark.svg" height="48" alt="LINKEDIN"/>
+    </picture>
+  </a>
+  &nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/glow-name-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="assets/glow-name-light.svg"/>
+    <img src="assets/glow-name-dark.svg" height="48" alt="MARTIN ALONSO"/>
+  </picture>
+  &nbsp;&nbsp;
+  <a href="mailto:datascienceworld1805@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/glow-email-dark.svg"/>
+      <source media="(prefers-color-scheme: light)" srcset="assets/glow-email-light.svg"/>
+      <img src="assets/glow-email-dark.svg" height="48" alt="DATASCIENCEWORLD1805@GMAIL.COM"/>
+    </picture>
+  </a>
 </p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg"/>
-  <img src="assets/footer-dark.svg" width="100%" alt="Ingest, train, serve, agent. Thanks for visiting."/>
+  <img src="assets/footer-dark.svg" width="100%" alt="INGEST → TRAIN → SERVE → AGENT. Thanks for visiting."/>
 </picture>

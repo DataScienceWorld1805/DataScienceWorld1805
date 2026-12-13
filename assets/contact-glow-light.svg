@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="72" viewBox="0 0 920 72" role="img" aria-label="LinkedIn Martin Alonso Email">
+  <defs>
+    <filter id="g1" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="g2" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="g3" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <style>
+    .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;font-weight:800;letter-spacing:1.5px}
+  </style>
+  <text x="20" y="44" class="m" font-size="22" fill="#0284c7" filter="url(#g1)">LINKEDIN</text>
+  <text x="20" y="44" class="m" font-size="22" fill="#0369a1">LINKEDIN</text>
+  <text x="168" y="44" class="m" font-size="18" fill="#94a3b8">·</text>
+  <text x="190" y="44" class="m" font-size="22" fill="#d97706" filter="url(#g2)">MARTIN ALONSO</text>
+  <text x="190" y="44" class="m" font-size="22" fill="#b45309">MARTIN ALONSO</text>
+  <text x="420" y="44" class="m" font-size="18" fill="#94a3b8">·</text>
+  <text x="442" y="44" class="m" font-size="18" fill="#047857" filter="url(#g3)">DATASCIENCEWORLD1805@GMAIL.COM</text>
+  <text x="442" y="44" class="m" font-size="18" fill="#065f46">DATASCIENCEWORLD1805@GMAIL.COM</text>
+</svg>
