@@ -188,9 +188,9 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/orbit-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="assets/orbit-light.svg"/>
-  <img src="assets/orbit-dark.svg" width="100%" alt="Tech stack orbit around AI / ML engineer core. Larger rotating pills: GenAI, ML/DL and MLOps tools."/>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/orbit-aiml-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/orbit-aiml-light.svg"/>
+  <img src="assets/orbit-aiml-dark.svg" width="100%" alt="Tech stack orbit around AI / ML engineer core. Larger rotating pills: GenAI, ML/DL and MLOps tools."/>
 </picture>
 
 <details>
