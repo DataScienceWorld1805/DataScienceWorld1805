@@ -42,59 +42,11 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="assets/terminal-light.svg"/>
-    <img src="assets/terminal-dark.svg" width="860" alt="Terminal overview: Martin Alonso, AI Engineer | ML Engineer. LLMs, RAG, agents, PyTorch, LangGraph, MLOps. Banco Galicia AI Engineer, Tsoft/Movistar production ML, UTN FRBA Generative AI."/>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/overview-panel-dark.svg?v=2"/>
+    <source media="(prefers-color-scheme: light)" srcset="assets/overview-panel-light.svg?v=2"/>
+    <img src="assets/overview-panel-dark.svg?v=2" width="100%" alt="Overview: Martin Alonso, AI Engineer | ML Engineer. I build AI systems and ship them to production. Stack ingest → train → serve → agent. Banco Galicia, Tsoft × Movistar. Open to AI / ML Engineer roles."/>
   </picture>
 </p>
-
-<p align="justify">I build AI systems and ship them to production. With <b>5+ years</b> in Data Science environments, I design, train, and deploy Machine Learning and Deep Learning models, develop generative AI agents, and create the data architectures that support them.</p>
-
-<p align="justify">My edge is connecting Data Science with ML engineering: accurate models that are also <b>scalable</b>, <b>automated</b>, and <b>maintainable</b> — linking research to real business needs.</p>
-
-<p><b>What I bring</b></p>
-
-<table width="100%">
-  <thead>
-    <tr>
-      <th width="6%"></th>
-      <th width="28%" align="left">Focus</th>
-      <th width="66%" align="left">Outcome</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center">🧠</td>
-      <td><b>Production ML</b></td>
-      <td align="justify">As AI / Machine Learning Engineer Ssr. at Tsoft (Movistar–Telefónica), I developed and shipped AI and ML models to production to improve customer operations — not notebooks, systems that run.</td>
-    </tr>
-    <tr>
-      <td align="center">🤖</td>
-      <td><b>LLMs, RAG &amp; agents</b></td>
-      <td align="justify">I design retrieval-grounded and multi-agent systems: forensic RAG with cited answers, LangGraph orchestrator-worker research agents, and agents that turn business questions into auditable analysis. UTN FRBA Generative AI diploma (outstanding).</td>
-    </tr>
-    <tr>
-      <td align="center">📉</td>
-      <td><b>Applied ML</b></td>
-      <td align="justify">Supervised and unsupervised models tied to business risk: credit-risk Random Forest (0.93 accuracy and ROC-AUC on test), e-commerce fraud LightGBM (ROC-AUC 0.95, F1 0.88), and customer segmentation for targeting.</td>
-    </tr>
-    <tr>
-      <td align="center">⚙️</td>
-      <td><b>MLOps</b></td>
-      <td align="justify">Full lifecycle from train to serve: Airflow orchestration, Docker, Kubernetes, GitLab CI/CD, and cloud (AWS / GCP). DevOps and cloud background so models are deployable, monitored, and maintainable.</td>
-    </tr>
-    <tr>
-      <td align="center">🏦</td>
-      <td><b>AI in production systems</b></td>
-      <td align="justify">At Banco Galicia I work as Software Developer / AI Engineer on core financial SWIFT messaging — modernizing a production platform where reliability, data flow, and engineering discipline matter as much as the model.</td>
-    </tr>
-    <tr>
-      <td align="center">🔭</td>
-      <td><b>End-to-end AI</b></td>
-      <td align="justify">Headline stack in practice: Python, PyTorch, LangGraph, SQL, MLOps, Docker, and cloud. From ingestion and ETL through training to FastAPI serving and agents — <code>INGEST → TRAIN → SERVE → AGENT</code>.</td>
-    </tr>
-  </tbody>
-</table>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"/>
