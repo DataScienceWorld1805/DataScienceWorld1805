@@ -63,17 +63,38 @@
   </picture>
 </p>
 
-I build AI systems and ship them to production. With **5+ years** in Data Science environments, I design, train, and deploy Machine Learning and Deep Learning models, develop generative AI agents, and create the data architectures that support them.
+<p align="justify">I build AI systems and ship them to production. With <b>5+ years</b> in Data Science environments, I design, train, and deploy Machine Learning and Deep Learning models, develop generative AI agents, and create the data architectures that support them.</p>
 
-My edge is connecting Data Science with ML engineering: accurate models that are also **scalable**, **automated**, and **maintainable** — linking research to real business needs.
+<p align="justify">My edge is connecting Data Science with ML engineering: accurate models that are also <b>scalable</b>, <b>automated</b>, and <b>maintainable</b> — linking research to real business needs.</p>
 
-**What I bring**
+<p><b>What I bring</b></p>
 
-| | Focus | Outcome |
-|:-:|---|---|
-| 🔭 | **End-to-end ownership** | From large-scale ingestion and ETL to models in production |
-| ⚙️ | **MLOps** | Pipeline orchestration and automated deployment |
-| 📈 | **Impact** | AI systems optimized for measurable results |
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="6%"></th>
+      <th width="28%" align="left">Focus</th>
+      <th width="66%" align="left">Outcome</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">🔭</td>
+      <td><b>End-to-end ownership</b></td>
+      <td align="justify">From large-scale ingestion and ETL to models in production.</td>
+    </tr>
+    <tr>
+      <td align="center">⚙️</td>
+      <td><b>MLOps</b></td>
+      <td align="justify">Pipeline orchestration and automated deployment across the full lifecycle.</td>
+    </tr>
+    <tr>
+      <td align="center">📈</td>
+      <td><b>Impact</b></td>
+      <td align="justify">AI systems optimized for measurable results, not just model metrics.</td>
+    </tr>
+  </tbody>
+</table>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"/>
