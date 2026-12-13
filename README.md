@@ -1,4 +1,4 @@
-<!-- Profile identity: FORGE — production AI (ingest → train → serve → agent). Custom SVGs in /assets. Dark/light aware. No view counters, GIFs, or third-party stats widgets. -->
+<!-- Profile identity: FORGE — production AI (ingest → train → serve → agent). Custom SVGs in /assets. Dark/light aware. No view counters, GIFs, or third-party stats widgets. ask-*.svg is a replay, not a live model. -->
 
 <a id="top"></a>
 <picture>
@@ -25,6 +25,7 @@
   <a href="#telemetry"><img src="assets/nav-04.svg" height="28" alt="04 telemetry"/></a>
   <a href="#forging"><img src="assets/nav-05.svg" height="28" alt="05 forging"/></a>
   <a href="#connect"><img src="assets/nav-06.svg" height="28" alt="06 connect"/></a>
+  <a href="#ask"><img src="assets/nav-07.svg" height="28" alt="07 ask"/></a>
 </p>
 
 <picture>
@@ -32,6 +33,20 @@
   <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg"/>
   <img src="assets/divider-dark.svg" width="100%" alt=""/>
 </picture>
+
+<a id="ask"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ask-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/ask-light.svg"/>
+  <img src="assets/ask-dark.svg" width="100%" alt="Who can build a RAG system that cites its sources? Martin Alonso, AI and ML Engineer: a forensic RAG with cited answers, LangGraph research agents, and a credit risk Random Forest with 0.93 accuracy and ROC-AUC. Open to AI and ML roles."/>
+</picture>
+
+<p align="center"><sub>Sources:
+  <a href="https://github.com/DataScienceWorld1805/Agente_IA_Criminalistica_Forence">[1] Forensic RAG</a> ·
+  <a href="https://github.com/DataScienceWorld1805/Multiple_Agent_AI">[2] Multi-Agent Research</a> ·
+  <a href="https://github.com/DataScienceWorld1805/EDA-ML-MODELO-1">[3] Credit Risk</a> ·
+  <a href="https://www.linkedin.com/in/martin-oscar-alonso-75801b78/">[4] LinkedIn</a>
+</sub></p>
 
 <a id="overview"></a>
 <picture>
@@ -203,6 +218,10 @@ My edge is connecting Data Science with ML engineering: accurate models that are
   <img src="assets/h-telemetry-dark.svg" width="100%" alt="04 Telemetry"/>
 </picture>
 
+<details>
+<summary><b>Open telemetry</b></summary>
+<br/>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"/>
@@ -232,31 +251,6 @@ My edge is connecting Data Science with ML engineering: accurate models that are
   </picture>
 </p>
 
-<p align="center">
-  <a href="https://github.com/DataScienceWorld1805">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=DataScienceWorld1805&amp;bg_color=0f172a&amp;color=38bdf8&amp;line=10b981&amp;point=38bdf8&amp;area=true&amp;hide_border=true"/>
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=DataScienceWorld1805&amp;bg_color=f8fafc&amp;color=0284c7&amp;line=047857&amp;point=0284c7&amp;area=true&amp;hide_border=true"/>
-      <img src="https://github-readme-activity-graph.vercel.app/graph?username=DataScienceWorld1805&amp;bg_color=0f172a&amp;color=38bdf8&amp;line=10b981&amp;point=38bdf8&amp;area=true&amp;hide_border=true" width="100%" alt="GitHub activity graph"/>
-    </picture>
-  </a>
-</p>
-
-<details>
-<summary><b>More live cards</b> <sub>(third-party; may be slow)</sub></summary>
-<br/>
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=DataScienceWorld1805&amp;show_icons=true&amp;hide_border=true&amp;rank_icon=github&amp;border_radius=12&amp;bg_color=0f172a&amp;title_color=38bdf8&amp;icon_color=10b981&amp;text_color=e2e8f0&amp;ring_color=38bdf8"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=DataScienceWorld1805&amp;show_icons=true&amp;hide_border=true&amp;rank_icon=github&amp;border_radius=12&amp;bg_color=f8fafc&amp;title_color=0284c7&amp;icon_color=047857&amp;text_color=0f172a&amp;ring_color=0284c7"/>
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=DataScienceWorld1805&amp;show_icons=true&amp;hide_border=true&amp;rank_icon=github&amp;border_radius=12&amp;bg_color=0f172a&amp;title_color=38bdf8&amp;icon_color=10b981&amp;text_color=e2e8f0&amp;ring_color=38bdf8" alt="GitHub stats"/>
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=DataScienceWorld1805&amp;hide_border=true&amp;border_radius=12&amp;background=0F172A&amp;ring=38BDF8&amp;fire=10B981&amp;currStreakLabel=38BDF8&amp;sideLabels=E2E8F0&amp;currStreakNum=E2E8F0&amp;sideNums=E2E8F0&amp;dates=64748B&amp;stroke=1E293B"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=DataScienceWorld1805&amp;hide_border=true&amp;border_radius=12&amp;background=F8FAFC&amp;ring=0284C7&amp;fire=047857&amp;currStreakLabel=0284C7&amp;sideLabels=0F172A&amp;currStreakNum=0F172A&amp;sideNums=0F172A&amp;dates=64748B&amp;stroke=CBD5E1"/>
-    <img height="165" src="https://streak-stats.demolab.com?user=DataScienceWorld1805&amp;hide_border=true&amp;border_radius=12&amp;background=0F172A&amp;ring=38BDF8&amp;fire=10B981&amp;currStreakLabel=38BDF8&amp;sideLabels=E2E8F0&amp;currStreakNum=E2E8F0&amp;sideNums=E2E8F0&amp;dates=64748B&amp;stroke=1E293B" alt="GitHub streak"/>
-  </picture>
-</p>
 </details>
 
 <picture>
@@ -294,12 +288,6 @@ My edge is connecting Data Science with ML engineering: accurate models that are
 </picture>
 
 <p align="center">Building production ML, GenAI agents, or RAG systems — or hiring for an AI / ML Engineer role? Let's talk.</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/martin-oscar-alonso-75801b78/"><img src="assets/badge-linkedin.svg" height="38" alt="LinkedIn"/></a>
-  <a href="mailto:datascienceworld1805@gmail.com"><img src="assets/badge-email.svg" height="38" alt="Email"/></a>
-  <a href="https://github.com/DataScienceWorld1805"><img src="assets/badge-github.svg" height="38" alt="GitHub"/></a>
-</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/martin-oscar-alonso-75801b78/">
