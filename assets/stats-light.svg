@@ -1,66 +1,99 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="580" height="290" viewBox="0 0 580 290" role="img" aria-label="System telemetry">
-  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f8fafc"/></linearGradient></defs>
-  <rect x="1" y="1" width="578" height="288" rx="18" fill="url(#bg)" stroke="#0284c7" stroke-opacity=".55"/>
+  <defs>
+    <linearGradient id="bg-stats-light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f8fafc"/>
+    </linearGradient>
+    <linearGradient id="sh-stats-light" x1="0" x2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip-stats-light"><rect x="1" y="1" width="578" height="288" rx="18"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="578" height="288" rx="18" fill="url(#bg-stats-light)" stroke="#0284c7" stroke-opacity=".95"/>
+  <g clip-path="url(#clip-stats-light)">
+    <rect x="-90" y="0" width="70" height="290" fill="url(#sh-stats-light)" transform="skewX(-20)">
+      <animate attributeName="x" values="-90;620;620" keyTimes="0;.5;1" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
   <path d="M14 28 V14 H28" fill="none" stroke="#0284c7" stroke-width="1.6"/>
   <path d="M552 14 H566 V28" fill="none" stroke="#0284c7" stroke-width="1.6"/>
   <path d="M14 262 V276 H28" fill="none" stroke="#0284c7" stroke-width="1.6"/>
   <path d="M552 276 H566 V262" fill="none" stroke="#0284c7" stroke-width="1.6"/>
-  <circle cx="24" cy="30" r="4" fill="#10b981"/>
-  <text x="36" y="34" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" font-weight="800" letter-spacing="1.5" fill="#0f172a">SYSTEM TELEMETRY</text>
-  <text x="556" y="34" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11" fill="#0284c7">@DataScienceWorld1805  ·  2026-12-13</text>
-  
-  <g transform="translate(24 58)">
-    <rect width="168" height="96" rx="14" fill="#f1f5f9" stroke="#0284c7" stroke-opacity=".55"/>
-    <text x="14" y="26" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="10" font-weight="700" letter-spacing="0.8" fill="#64748b">CONTRIBUTIONS · 1Y</text>
-    <text x="14" y="72" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="32" font-weight="800" fill="#0284c7">244</text>
-    <rect x="128" y="68" width="22" height="14" rx="2" fill="#0284c7" fill-opacity=".18"/>
-    <rect x="132" y="74" width="4" height="5" fill="#0284c7" opacity=".8"/>
-    <rect x="138" y="71" width="4" height="8" fill="#0284c7" opacity=".9"/>
-    <rect x="144" y="68" width="4" height="11" fill="#0284c7"/>
+  <g transform="translate(24 18)">
+    <rect width="188" height="30" rx="10" fill="#ffffff" stroke="#0284c7" stroke-opacity=".95"/>
+    <circle cx="16" cy="15" r="8" fill="#0284c7" fill-opacity=".16">
+      <animate attributeName="r" values="7;9;7" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="16" cy="15" r="3" fill="#0284c7"/>
+    <text x="30" y="20" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="800" letter-spacing="1.2" fill="#0f172a">SYSTEM TELEMETRY</text>
   </g>
-  <g transform="translate(208 58)">
-    <rect width="168" height="96" rx="14" fill="#f1f5f9" stroke="#047857" stroke-opacity=".55"/>
-    <text x="14" y="26" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="10" font-weight="700" letter-spacing="0.8" fill="#64748b">CURRENT STREAK</text>
-    <text x="14" y="72" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="32" font-weight="800" fill="#047857">1d</text>
-    <rect x="128" y="68" width="22" height="14" rx="2" fill="#047857" fill-opacity=".18"/>
-    <rect x="132" y="74" width="4" height="5" fill="#047857" opacity=".8"/>
-    <rect x="138" y="71" width="4" height="8" fill="#047857" opacity=".9"/>
-    <rect x="144" y="68" width="4" height="11" fill="#047857"/>
+  <text x="556" y="38" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#0284c7">@DataScienceWorld1805 · 2026-12-13</text>
+  <g transform="translate(24 62)">
+    <rect width="168" height="96" rx="12" fill="#ffffff" stroke="#0284c7" stroke-opacity=".95"/>
+    <text x="14" y="24" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700" letter-spacing="0.9" fill="#64748b">CONTRIBUTIONS · 1Y</text>
+    <text x="14" y="72" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="32" font-weight="800" fill="#0284c7">244</text>
+    <circle cx="142" cy="68" r="12" fill="#0284c7" fill-opacity=".16">
+      <animate attributeName="r" values="10;13;10" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="134" y="72" width="3.5" height="6" rx="1" fill="#0284c7" opacity=".75"/>
+    <rect x="139.5" y="68" width="3.5" height="10" rx="1" fill="#0284c7" opacity=".9"/>
+    <rect x="145" y="64" width="3.5" height="14" rx="1" fill="#0284c7"/>
   </g>
-  <g transform="translate(392 58)">
-    <rect width="168" height="96" rx="14" fill="#f1f5f9" stroke="#a78bfa" stroke-opacity=".55"/>
-    <text x="14" y="26" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="10" font-weight="700" letter-spacing="0.8" fill="#64748b">LONGEST STREAK</text>
-    <text x="14" y="72" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="32" font-weight="800" fill="#a78bfa">3d</text>
-    <rect x="128" y="68" width="22" height="14" rx="2" fill="#a78bfa" fill-opacity=".18"/>
-    <rect x="132" y="74" width="4" height="5" fill="#a78bfa" opacity=".8"/>
-    <rect x="138" y="71" width="4" height="8" fill="#a78bfa" opacity=".9"/>
-    <rect x="144" y="68" width="4" height="11" fill="#a78bfa"/>
+  <g transform="translate(208 62)">
+    <rect width="168" height="96" rx="12" fill="#ffffff" stroke="#047857" stroke-opacity=".95"/>
+    <text x="14" y="24" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700" letter-spacing="0.9" fill="#64748b">CURRENT STREAK</text>
+    <text x="14" y="72" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="32" font-weight="800" fill="#047857">1d</text>
+    <circle cx="142" cy="68" r="12" fill="#047857" fill-opacity=".16">
+      <animate attributeName="r" values="10;13;10" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="134" y="72" width="3.5" height="6" rx="1" fill="#047857" opacity=".75"/>
+    <rect x="139.5" y="68" width="3.5" height="10" rx="1" fill="#047857" opacity=".9"/>
+    <rect x="145" y="64" width="3.5" height="14" rx="1" fill="#047857"/>
   </g>
-  <g transform="translate(24 168)">
-    <rect width="168" height="96" rx="14" fill="#f1f5f9" stroke="#f59e0b" stroke-opacity=".55"/>
-    <text x="14" y="26" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="10" font-weight="700" letter-spacing="0.8" fill="#64748b">STARS EARNED</text>
-    <text x="14" y="72" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="32" font-weight="800" fill="#f59e0b">1</text>
-    <rect x="128" y="68" width="22" height="14" rx="2" fill="#f59e0b" fill-opacity=".18"/>
-    <rect x="132" y="74" width="4" height="5" fill="#f59e0b" opacity=".8"/>
-    <rect x="138" y="71" width="4" height="8" fill="#f59e0b" opacity=".9"/>
-    <rect x="144" y="68" width="4" height="11" fill="#f59e0b"/>
+  <g transform="translate(392 62)">
+    <rect width="168" height="96" rx="12" fill="#ffffff" stroke="#7c3aed" stroke-opacity=".95"/>
+    <text x="14" y="24" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700" letter-spacing="0.9" fill="#64748b">LONGEST STREAK</text>
+    <text x="14" y="72" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="32" font-weight="800" fill="#7c3aed">3d</text>
+    <circle cx="142" cy="68" r="12" fill="#7c3aed" fill-opacity=".16">
+      <animate attributeName="r" values="10;13;10" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="134" y="72" width="3.5" height="6" rx="1" fill="#7c3aed" opacity=".75"/>
+    <rect x="139.5" y="68" width="3.5" height="10" rx="1" fill="#7c3aed" opacity=".9"/>
+    <rect x="145" y="64" width="3.5" height="14" rx="1" fill="#7c3aed"/>
   </g>
-  <g transform="translate(208 168)">
-    <rect width="168" height="96" rx="14" fill="#f1f5f9" stroke="#22d3ee" stroke-opacity=".55"/>
-    <text x="14" y="26" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="10" font-weight="700" letter-spacing="0.8" fill="#64748b">PUBLIC REPOS</text>
-    <text x="14" y="72" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="32" font-weight="800" fill="#22d3ee">17</text>
-    <rect x="128" y="68" width="22" height="14" rx="2" fill="#22d3ee" fill-opacity=".18"/>
-    <rect x="132" y="74" width="4" height="5" fill="#22d3ee" opacity=".8"/>
-    <rect x="138" y="71" width="4" height="8" fill="#22d3ee" opacity=".9"/>
-    <rect x="144" y="68" width="4" height="11" fill="#22d3ee"/>
+  <g transform="translate(24 172)">
+    <rect width="168" height="96" rx="12" fill="#ffffff" stroke="#d97706" stroke-opacity=".95"/>
+    <text x="14" y="24" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700" letter-spacing="0.9" fill="#64748b">STARS EARNED</text>
+    <text x="14" y="72" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="32" font-weight="800" fill="#d97706">1</text>
+    <circle cx="142" cy="68" r="12" fill="#d97706" fill-opacity=".16">
+      <animate attributeName="r" values="10;13;10" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="134" y="72" width="3.5" height="6" rx="1" fill="#d97706" opacity=".75"/>
+    <rect x="139.5" y="68" width="3.5" height="10" rx="1" fill="#d97706" opacity=".9"/>
+    <rect x="145" y="64" width="3.5" height="14" rx="1" fill="#d97706"/>
   </g>
-  <g transform="translate(392 168)">
-    <rect width="168" height="96" rx="14" fill="#f1f5f9" stroke="#f472b6" stroke-opacity=".55"/>
-    <text x="14" y="26" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="10" font-weight="700" letter-spacing="0.8" fill="#64748b">PULL REQUESTS</text>
-    <text x="14" y="72" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="32" font-weight="800" fill="#f472b6">0</text>
-    <rect x="128" y="68" width="22" height="14" rx="2" fill="#f472b6" fill-opacity=".18"/>
-    <rect x="132" y="74" width="4" height="5" fill="#f472b6" opacity=".8"/>
-    <rect x="138" y="71" width="4" height="8" fill="#f472b6" opacity=".9"/>
-    <rect x="144" y="68" width="4" height="11" fill="#f472b6"/>
+  <g transform="translate(208 172)">
+    <rect width="168" height="96" rx="12" fill="#ffffff" stroke="#0891b2" stroke-opacity=".95"/>
+    <text x="14" y="24" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700" letter-spacing="0.9" fill="#64748b">PUBLIC REPOS</text>
+    <text x="14" y="72" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="32" font-weight="800" fill="#0891b2">17</text>
+    <circle cx="142" cy="68" r="12" fill="#0891b2" fill-opacity=".16">
+      <animate attributeName="r" values="10;13;10" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="134" y="72" width="3.5" height="6" rx="1" fill="#0891b2" opacity=".75"/>
+    <rect x="139.5" y="68" width="3.5" height="10" rx="1" fill="#0891b2" opacity=".9"/>
+    <rect x="145" y="64" width="3.5" height="14" rx="1" fill="#0891b2"/>
+  </g>
+  <g transform="translate(392 172)">
+    <rect width="168" height="96" rx="12" fill="#ffffff" stroke="#db2777" stroke-opacity=".95"/>
+    <text x="14" y="24" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700" letter-spacing="0.9" fill="#64748b">PULL REQUESTS</text>
+    <text x="14" y="72" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="32" font-weight="800" fill="#db2777">0</text>
+    <circle cx="142" cy="68" r="12" fill="#db2777" fill-opacity=".16">
+      <animate attributeName="r" values="10;13;10" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="134" y="72" width="3.5" height="6" rx="1" fill="#db2777" opacity=".75"/>
+    <rect x="139.5" y="68" width="3.5" height="10" rx="1" fill="#db2777" opacity=".9"/>
+    <rect x="145" y="64" width="3.5" height="14" rx="1" fill="#db2777"/>
   </g>
 </svg>
