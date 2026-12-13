@@ -4,7 +4,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg"/>
-  <img src="assets/hero-dark.svg" width="100%" alt="Martin Alonso, AI Engineer | ML Engineer. Building AI systems for production. Pipeline: ingest, train, serve, agent."/>
+  <img src="assets/hero-dark.svg" width="100%" alt="Martin Alonso, AI Engineer | ML Engineer. Buenos Aires. In tech since 2017. AI Engineer at Banco Galicia. Stack ingest train rag serve mlops agent. Orbiting certifications, education and experience."/>
 </picture>
 
 <p align="center">
