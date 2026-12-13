@@ -328,30 +328,15 @@
   <img src="assets/h-connect-dark.svg" width="100%" alt="06 Connect"/>
 </picture>
 
-<p align="center">Building production ML, GenAI agents, or RAG systems — or hiring for an AI / ML Engineer role? Let's talk.</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/martin-oscar-alonso-75801b78/"><img src="assets/badge-linkedin.svg" height="38" alt="LinkedIn"/></a>
+  <a href="mailto:datascienceworld1805@gmail.com"><img src="assets/badge-email.svg" height="38" alt="Email"/></a>
+  <a href="https://github.com/DataScienceWorld1805"><img src="assets/badge-github.svg" height="38" alt="GitHub"/></a>
+</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/martin-oscar-alonso-75801b78/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/glow-linkedin-dark.svg"/>
-      <source media="(prefers-color-scheme: light)" srcset="assets/glow-linkedin-light.svg"/>
-      <img src="assets/glow-linkedin-dark.svg" height="48" alt="LINKEDIN"/>
-    </picture>
-  </a>
-  &nbsp;&nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/glow-name-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="assets/glow-name-light.svg"/>
-    <img src="assets/glow-name-dark.svg" height="48" alt="MARTIN ALONSO"/>
-  </picture>
-  &nbsp;&nbsp;
-  <a href="mailto:datascienceworld1805@gmail.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/glow-email-dark.svg"/>
-      <source media="(prefers-color-scheme: light)" srcset="assets/glow-email-light.svg"/>
-      <img src="assets/glow-email-dark.svg" height="48" alt="DATASCIENCEWORLD1805@GMAIL.COM"/>
-    </picture>
-  </a>
+  <b>Building production ML, GenAI agents, or RAG systems</b> — or hiring for an AI / ML Engineer role? Let's talk.<br/>
+  <sub>Open to AI Engineer / ML Engineer roles · 5+ years in Data Science · <code>INGEST → TRAIN → SERVE → AGENT</code></sub>
 </p>
 
 <picture>
