@@ -199,50 +199,50 @@
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+<img src="assets/tb/python.svg" height="34" alt="Python"/>
+<img src="assets/tb/sql.svg" height="34" alt="SQL"/>
+<img src="assets/tb/bash.svg" height="34" alt="Bash"/>
 
 **ML / Deep Learning**
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-331B4D?style=for-the-badge&logo=xgboost&logoColor=white)
-![LightGBM](https://img.shields.io/badge/LightGBM-A4C639?style=for-the-badge)
+<img src="assets/tb/pytorch.svg" height="34" alt="PyTorch"/>
+<img src="assets/tb/tensorflow.svg" height="34" alt="TensorFlow"/>
+<img src="assets/tb/keras.svg" height="34" alt="Keras"/>
+<img src="assets/tb/scikitlearn.svg" height="34" alt="scikit-learn"/>
+<img src="assets/tb/xgboost.svg" height="34" alt="XGBoost"/>
+<img src="assets/tb/lightgbm.svg" height="34" alt="LightGBM"/>
 
 **LLMs / GenAI**
 
-![LLMs](https://img.shields.io/badge/LLMs-111827?style=for-the-badge&logo=openai&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-0F172A?style=for-the-badge)
-![AI Agents](https://img.shields.io/badge/AI%20Agents-1E293B?style=for-the-badge)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white)
+<img src="assets/tb/llms.svg" height="34" alt="LLMs"/>
+<img src="assets/tb/rag.svg" height="34" alt="RAG"/>
+<img src="assets/tb/agents.svg" height="34" alt="AI Agents"/>
+<img src="assets/tb/langgraph.svg" height="34" alt="LangGraph"/>
+<img src="assets/tb/langchain.svg" height="34" alt="LangChain"/>
+<img src="assets/tb/chromadb.svg" height="34" alt="ChromaDB"/>
+<img src="assets/tb/openai.svg" height="34" alt="OpenAI"/>
+<img src="assets/tb/anthropic.svg" height="34" alt="Anthropic"/>
+<img src="assets/tb/gemini.svg" height="34" alt="Gemini"/>
+<img src="assets/tb/groq.svg" height="34" alt="Groq"/>
 
 **Data**
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![ETL](https://img.shields.io/badge/ETL-334155?style=for-the-badge)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+<img src="assets/tb/pandas.svg" height="34" alt="Pandas"/>
+<img src="assets/tb/numpy.svg" height="34" alt="NumPy"/>
+<img src="assets/tb/etl.svg" height="34" alt="ETL"/>
+<img src="assets/tb/fastapi.svg" height="34" alt="FastAPI"/>
+<img src="assets/tb/sqlserver.svg" height="34" alt="SQL Server"/>
 
 **MLOps / Cloud**
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
-![GitLab CI/CD](https://img.shields.io/badge/GitLab%20CI%2FCD-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+<img src="assets/tb/docker.svg" height="34" alt="Docker"/>
+<img src="assets/tb/kubernetes.svg" height="34" alt="Kubernetes"/>
+<img src="assets/tb/airflow.svg" height="34" alt="Apache Airflow"/>
+<img src="assets/tb/gitlab.svg" height="34" alt="GitLab CI/CD"/>
+<img src="assets/tb/jenkins.svg" height="34" alt="Jenkins"/>
+<img src="assets/tb/git.svg" height="34" alt="Git"/>
+<img src="assets/tb/aws.svg" height="34" alt="AWS"/>
+<img src="assets/tb/gcp.svg" height="34" alt="Google Cloud"/>
 
 </details>
 

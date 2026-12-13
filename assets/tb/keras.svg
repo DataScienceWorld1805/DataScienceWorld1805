@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="38" viewBox="0 0 124 38" role="img" aria-label="KERAS">
+  <defs>
+    <linearGradient id="sh-keras" x1="0" x2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c-keras"><rect x="1" y="1" width="122" height="36" rx="10"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="122" height="36" rx="10" fill="#0f172a" stroke="#D00000" stroke-opacity=".95"/>
+  <g clip-path="url(#c-keras)">
+    <rect x="-70" y="0" width="46" height="38" fill="url(#sh-keras)" transform="skewX(-20)">
+      <animate attributeName="x" values="-70;164;164" keyTimes="0;.45;1" dur="3.6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <circle cx="20" cy="19" r="11" fill="#D00000" fill-opacity=".16">
+    <animate attributeName="r" values="9;12;9" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <g transform="translate(14.00 13.00) scale(0.5000)"><path d="M24 0H0v24h24V0zM8.45 5.16l.2.17v6.24l6.46-6.45h1.96l.2.4-5.14 5.1 5.47 7.94-.2.3h-1.94l-4.65-6.88-2.16 2.08v4.6l-.19.2H7l-.2-.2V5.33l.17-.17h1.48z" fill="#D00000"/></g>
+  <text x="38" y="23.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="800" fill="#e6f1ff" letter-spacing="1.2">KERAS</text>
+</svg>
