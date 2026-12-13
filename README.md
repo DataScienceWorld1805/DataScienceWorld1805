@@ -224,6 +224,24 @@ My edge is connecting Data Science with ML engineering: accurate models that are
   </picture>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg"/>
+    <img src="assets/activity-dark.svg" width="100%" alt="Activity overview: 100% commits. Contributed to Multiple_Agent_AI and other repositories."/>
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/DataScienceWorld1805">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=DataScienceWorld1805&amp;bg_color=0f172a&amp;color=38bdf8&amp;line=10b981&amp;point=38bdf8&amp;area=true&amp;hide_border=true"/>
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=DataScienceWorld1805&amp;bg_color=f8fafc&amp;color=0284c7&amp;line=047857&amp;point=0284c7&amp;area=true&amp;hide_border=true"/>
+      <img src="https://github-readme-activity-graph.vercel.app/graph?username=DataScienceWorld1805&amp;bg_color=0f172a&amp;color=38bdf8&amp;line=10b981&amp;point=38bdf8&amp;area=true&amp;hide_border=true" width="100%" alt="GitHub activity graph"/>
+    </picture>
+  </a>
+</p>
+
 <details>
 <summary><b>More live cards</b> <sub>(third-party; may be slow)</sub></summary>
 <br/>
