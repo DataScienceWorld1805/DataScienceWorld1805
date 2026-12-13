@@ -2,7 +2,11 @@
 
 <div align="center">
 
-  <img src="./assets/profile.jpg" alt="Martin Alonso — AI Engineer" width="160" height="160" style="border-radius: 50%;" />
+  <img src="./assets/banner.jpg" alt="AI Engineer | ML Engineer banner" width="100%" />
+
+  <br/><br/>
+
+  <img src="./assets/profile.jpg" alt="Martin Alonso — AI Engineer" width="180" />
 
   # Martin Alonso
 
