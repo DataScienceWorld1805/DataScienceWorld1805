@@ -129,6 +129,26 @@ My edge is connecting Data Science with ML engineering: accurate models that are
       </a>
     </td>
   </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/DataScienceWorld1805/Flujo_Airflow_Predicciones_NBA">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-airflow-dark.svg"/>
+          <source media="(prefers-color-scheme: light)" srcset="assets/card-airflow-light.svg"/>
+          <img src="assets/card-airflow-dark.svg" width="100%" alt="NBA MLOps Pipeline: Apache Airflow DAG with Papermill, XGBoost and LightGBM."/>
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/DataScienceWorld1805/Deteccion_de_Fraude_E-Commerce_Gradient_Boosting_LightGBM">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-fraud-dark.svg"/>
+          <source media="(prefers-color-scheme: light)" srcset="assets/card-fraud-light.svg"/>
+          <img src="assets/card-fraud-dark.svg" width="100%" alt="E-Commerce Fraud ML: 100k transactions, LightGBM, ROC-AUC 0.95, F1 0.88."/>
+        </picture>
+      </a>
+    </td>
+  </tr>
 </table>
 
 <p align="center"><sub><a href="https://github.com/DataScienceWorld1805?tab=repositories">All repositories →</a></sub></p>
