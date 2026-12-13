@@ -262,18 +262,12 @@ My edge is connecting Data Science with ML engineering: accurate models that are
   <img src="assets/h-forging-dark.svg" width="100%" alt="05 Currently Forging"/>
 </picture>
 
-Researching and learning **Rust** and its AI ecosystem:
-
-- **Candle** and **Burn** for deep learning
-- **Rig** for LLM apps and agents
-- **ort** for ONNX inference
-- **linfa** for classical Machine Learning
-
-Goal: ship AI systems in production with better performance and lower resource usage.
-
-<p>
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&amp;logo=rust&amp;logoColor=white" alt="Rust"/>
-  <img src="https://img.shields.io/badge/ONNX-5B5EA6?style=for-the-badge" alt="ONNX"/>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/forging-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="assets/forging-light.svg"/>
+    <img src="assets/forging-dark.svg" width="100%" alt="Currently forging: Rust AI ecosystem — Candle, Burn, Rig, ort, linfa. Goal: faster production AI with lower resource usage."/>
+  </picture>
 </p>
 
 <picture>
