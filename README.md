@@ -44,7 +44,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg"/>
     <source media="(prefers-color-scheme: light)" srcset="assets/terminal-light.svg"/>
-    <img src="assets/terminal-dark.svg" width="860" alt="Terminal overview: Martin Alonso, AI Engineer | ML Engineer. Mission and strengths."/>
+    <img src="assets/terminal-dark.svg" width="860" alt="Terminal overview: Martin Alonso, AI Engineer | ML Engineer. LLMs, RAG, agents, PyTorch, LangGraph, MLOps. Banco Galicia AI Engineer, Tsoft/Movistar production ML, UTN FRBA Generative AI."/>
   </picture>
 </p>
 
