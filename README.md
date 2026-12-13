@@ -19,12 +19,12 @@
 </p>
 
 <p align="center">
-  <a href="#overview"><img src="assets/nav-01.svg" height="28" alt="01 overview"/></a>
-  <a href="#projects"><img src="assets/nav-02.svg" height="28" alt="02 projects"/></a>
-  <a href="#stack"><img src="assets/nav-03.svg" height="28" alt="03 stack"/></a>
-  <a href="#telemetry"><img src="assets/nav-04.svg" height="28" alt="04 telemetry"/></a>
-  <a href="#forging"><img src="assets/nav-05.svg" height="28" alt="05 forging"/></a>
-  <a href="#connect"><img src="assets/nav-06.svg" height="28" alt="06 connect"/></a>
+  <a href="#overview"><img src="assets/nav-01.svg" height="34" alt="01 overview"/></a>
+  <a href="#projects"><img src="assets/nav-02.svg" height="34" alt="02 projects"/></a>
+  <a href="#stack"><img src="assets/nav-03.svg" height="34" alt="03 stack"/></a>
+  <a href="#telemetry"><img src="assets/nav-04.svg" height="34" alt="04 telemetry"/></a>
+  <a href="#forging"><img src="assets/nav-05.svg" height="34" alt="05 forging"/></a>
+  <a href="#connect"><img src="assets/nav-06.svg" height="34" alt="06 connect"/></a>
 </p>
 
 <picture>
