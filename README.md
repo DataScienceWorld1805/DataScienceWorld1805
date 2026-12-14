@@ -124,7 +124,7 @@
   </tr>
 </table>
 
-<p align="center"><sub><a href="https://github.com/DataScienceWorld1805?tab=repositories">All repositories →</a></sub></p>
+<p align="center"><sub><a href="https://github.com/DataScienceWorld1805?tab=repositories"><img src="assets/github-logo.png" width="14" height="14" alt=""/>&nbsp;All repositories →</a></sub></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"/>
